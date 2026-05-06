@@ -42,4 +42,6 @@ Displays YouTube-style video cards with thumbnails and titles.
 
 ![Project Screenshot]## Project Preview
 
-![Project Screenshot](image-link-here)
+![Project Screenshot]<img width="1876" height="927" alt="image" src="https://github.com/user-attachments/assets/5e55fd6d-a4da-4d96-b888-e2b7193ba28f" />
+
+
